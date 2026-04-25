@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agus Aditya — Fullstack Software Engineer. Portfolio showcasing high-performance JavaScript/TypeScript applications and architectural solutions.">
+  <meta name="author" content="Agus Aditya">
+  <title>AGUS ADITYA — FULLSTACK ENGINEER</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- Grid overlay (decorative) -->
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">AGUS<span class="accent">.</span>DEV</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Work</a>
+        <a href="#experience">Exp</a>
+        <a href="#testimonials">Words</a>
+        <a href="#contact" class="nav-cta-link">Contact</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-parallax" aria-hidden="true">
+      <div class="hero-block hero-block--1" data-parallax="0.2"></div>
+      <div class="hero-block hero-block--2" data-parallax="0.4"></div>
+      <div class="hero-block hero-block--3" data-parallax="0.6"></div>
+    </div>
+    <div class="hero-index" aria-hidden="true">01</div>
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-status">
+          <span class="dot"></span>
+          Available for work — 2026
+        </p>
+        <h1 class="hero-name">
+          <span class="line"><span class="line-inner">Agus</span></span>
+          <span class="line"><span class="line-inner"><span class="stroke-text">Adi</span><span class="accent-text">tya.</span></span></span>
+        </h1>
+        <p class="hero-role">Fullstack Software Engineer — Turning complex problems into elegant, scalable code.</p>
+        <div class="hero-meta">
+          <a href="#projects" class="hero-cta" id="heroCta">View Work →</a>
+          <a href="#contact" class="hero-cta hero-cta-outline" id="heroContact">Get In Touch</a>
+        </div>
+      </div>
+      <!-- Hero Portrait -->
+      <div class="hero-portrait">
+        <div class="hero-portrait-frame">
+          <img src="assets/hero-portrait.png" alt="Agus Aditya — Fullstack Engineer portrait" width="420" height="420" loading="eager">
+          <div class="hero-portrait-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">Scroll</div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-inner">
+      <span>React.js</span><span>///</span>
+      <span>Node.js</span><span>///</span>
+      <span>TypeScript</span><span>///</span>
+      <span>PostgreSQL</span><span>///</span>
+      <span>GraphQL</span><span>///</span>
+      <span>Redis</span><span>///</span>
+      <span>Microservices</span><span>///</span>
+      <span>WebSockets</span><span>///</span>
+      <span>React.js</span><span>///</span>
+      <span>Node.js</span><span>///</span>
+      <span>TypeScript</span><span>///</span>
+      <span>PostgreSQL</span><span>///</span>
+      <span>GraphQL</span><span>///</span>
+      <span>Redis</span><span>///</span>
+      <span>Microservices</span><span>///</span>
+      <span>WebSockets</span><span>///</span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section-padding" id="about">
+    <div class="container">
+      <div class="section-tag reveal" style="--d:0">002 — About</div>
+      <h2 class="section-heading reveal" style="--d:1">Who <em>I am</em></h2>
+
+      <div class="about-grid">
+        <div class="about-left reveal-left" style="--d:2">
+          <p class="about-text">
+            A <strong>Software Engineer</strong> specializing in the JavaScript/TypeScript ecosystem. Deeply focused on <strong>high-performance application architecture</strong>, robust backend security, and crafting seamless, high-interactivity frontend experiences.
+          </p>
+          <br>
+          <p class="about-text">
+            From optimizing database queries to perfecting pixel-level UI details — bridging the gap between powerful backends and beautiful frontends.
+          </p>
+        </div>
+        <div class="about-right reveal-right" style="--d:3">
+          <div class="about-code">
+            <span class="comment">// agus-aditya.config</span><br><br>
+            <span class="keyword">const</span> <span class="fn">engineer</span> = {<br>
+            &nbsp;&nbsp;name: <span class="string">"Agus Aditya"</span>,<br>
+            &nbsp;&nbsp;focus: <span class="string">"Fullstack"</span>,<br>
+            &nbsp;&nbsp;stack: [<span class="string">"React"</span>, <span class="string">"Node"</span>, <span class="string">"TS"</span>],<br>
+            &nbsp;&nbsp;passion: <span class="string">"Clean Architecture"</span>,<br>
+            &nbsp;&nbsp;location: <span class="string">"Denpasar, ID"</span>,<br>
+            &nbsp;&nbsp;status: <span class="string">"ACTIVE"</span><br>
+            };<br><br>
+            <span class="keyword">export default</span> engineer;
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section id="stats">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-cell reveal" style="--d:0">
+          <div class="stat-num"><span class="counter" data-target="2400">0</span>+</div>
+          <div class="stat-label">Commits / Year</div>
+        </div>
+        <div class="stat-cell reveal" style="--d:1">
+          <div class="stat-num"><span class="counter" data-target="15">0</span></div>
+          <div class="stat-label">Apps Deployed</div>
+        </div>
+        <div class="stat-cell reveal" style="--d:2">
+          <div class="stat-num"><span class="counter" data-target="99.9" data-decimal="true">0</span>%</div>
+          <div class="stat-label">System Uptime</div>
+        </div>
+        <div class="stat-cell reveal" style="--d:3">
+          <div class="stat-num"><span class="counter" data-target="98">0</span></div>
+          <div class="stat-label">Perf Score</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section-padding" id="skills">
+    <div class="container">
+      <div class="section-tag reveal" style="--d:0">003 — Stack</div>
+      <h2 class="section-heading reveal" style="--d:1">Tools <em>&amp; tech</em></h2>
+
+      <div class="skills-grid reveal-clip" style="--d:2">
+        <!-- Frontend -->
+        <div class="skill-panel">
+          <div class="skill-panel-index" aria-hidden="true">01</div>
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+          </div>
+        </div>
+
+        <!-- Backend (inverted) -->
+        <div class="skill-panel">
+          <div class="skill-panel-index" aria-hidden="true">02</div>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">GraphQL</span>
+          </div>
+        </div>
+
+        <!-- Technical -->
+        <div class="skill-panel">
+          <div class="skill-panel-index" aria-hidden="true">03</div>
+          <h3>Architecture</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Microservices</span>
+            <span class="skill-tag">REST API</span>
+            <span class="skill-tag">Unit Testing</span>
+            <span class="skill-tag">OAuth 2.0</span>
+            <span class="skill-tag">WebSockets</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE 2 ============ -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-inner" style="animation-direction: reverse;">
+      <span>Selected Work</span><span>///</span>
+      <span>Case Studies</span><span>///</span>
+      <span>Production Systems</span><span>///</span>
+      <span>Shipped Projects</span><span>///</span>
+      <span>Selected Work</span><span>///</span>
+      <span>Case Studies</span><span>///</span>
+      <span>Production Systems</span><span>///</span>
+      <span>Shipped Projects</span><span>///</span>
+      <span>Selected Work</span><span>///</span>
+      <span>Case Studies</span><span>///</span>
+      <span>Production Systems</span><span>///</span>
+      <span>Shipped Projects</span><span>///</span>
+    </div>
+  </div>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section-padding" id="projects">
+    <div class="container">
+      <div class="section-tag reveal" style="--d:0">004 — Work</div>
+      <h2 class="section-heading reveal" style="--d:1">Selected <em>projects</em></h2>
+
+      <!-- Project 1: OmniCart -->
+      <div class="project-item reveal" style="--d:0">
+        <div class="project-info">
+          <p class="project-number">Project 01 — E-Commerce</p>
+          <h3>OmniCart</h3>
+          <p class="project-desc">High-traffic online shopping platform with multi-payment gateway integration. Solved legacy latency with SSR via Next.js + Redis caching.</p>
+          <div class="project-results">
+            <span class="project-result">10k req/sec — zero downtime</span>
+            <span class="project-result">Page load: 4s → 0.8s</span>
+            <span class="project-result">5 payment gateways integrated</span>
+          </div>
+        </div>
+        <div class="project-visual">
+          <img src="assets/project-omnicart.png" alt="OmniCart E-Commerce dashboard interface" width="800" height="500" loading="lazy">
+          <div class="project-type-badge">E-COMM</div>
+        </div>
+      </div>
+
+      <!-- Project 2: Streamline Chat -->
+      <div class="project-item reveal" style="--d:0">
+        <div class="project-info">
+          <p class="project-number">Project 02 — SaaS</p>
+          <h3>Streamline Chat</h3>
+          <p class="project-desc">Professional-grade instant messaging for team collaboration. WebSockets (Socket.io) for instantaneous, bidirectional communication.</p>
+          <div class="project-results">
+            <span class="project-result">Latency under 100ms</span>
+            <span class="project-result">Real-time status + typing</span>
+            <span class="project-result">End-to-End Encryption (E2EE)</span>
+          </div>
+        </div>
+        <div class="project-visual">
+          <img src="assets/project-streamline.png" alt="Streamline Chat messaging interface" width="800" height="500" loading="lazy">
+          <div class="project-type-badge">SAAS</div>
+        </div>
+      </div>
+
+      <!-- Project 3: SupplyNode API -->
+      <div class="project-item reveal" style="--d:0">
+        <div class="project-info">
+          <p class="project-number">Project 03 — Logistics</p>
+          <h3>SupplyNode API</h3>
+          <p class="project-desc">Robust backend API for enterprise-scale warehouse management. Optimized PostgreSQL with strategic multi-column indexing.</p>
+          <div class="project-results">
+            <span class="project-result">Read speeds boosted 500%</span>
+            <span class="project-result">Swagger/OpenAPI docs</span>
+            <span class="project-result">Millions of inventory entries</span>
+          </div>
+        </div>
+        <div class="project-visual">
+          <img src="assets/project-supplynode.png" alt="SupplyNode API logistics dashboard" width="800" height="500" loading="lazy">
+          <div class="project-type-badge">API</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section-padding" id="experience">
+    <div class="container">
+      <div class="section-tag reveal" style="--d:0">005 — Experience</div>
+      <h2 class="section-heading reveal" style="--d:1">Work <em>history</em></h2>
+
+      <div class="exp-list">
+        <div class="exp-item reveal" style="--d:2">
+          <div class="exp-date-col">
+            <p class="exp-date">2025 — 2026</p>
+            <p class="exp-location">Denpasar, ID</p>
+          </div>
+          <div class="exp-content">
+            <h3 class="exp-company">Tech Solution Hub</h3>
+            <p class="exp-role">Web Developer</p>
+            <ul class="exp-desc">
+              <li>Developed 10+ custom internal dashboards for logistics clients.</li>
+              <li>Enforced rigorous QA standards through Jest testing frameworks.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-item reveal" style="--d:3">
+          <div class="exp-date-col">
+            <p class="exp-date">2023 — 2025</p>
+            <p class="exp-location">Denpasar, ID</p>
+          </div>
+          <div class="exp-content">
+            <h3 class="exp-company">PT Kreatif Kode Indonesia</h3>
+            <p class="exp-role">Fullstack Developer</p>
+            <ul class="exp-desc">
+              <li>Spearheaded migration from monolithic to Microservices ecosystem.</li>
+              <li>Reduced AWS infrastructure overhead by 15% via resource optimization.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-tag reveal" style="--d:0">006 — Words</div>
+      <h2 class="section-heading reveal" style="--d:1">What they <em>say</em></h2>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal" style="--d:2">
+          <div class="testimonial-mark">"</div>
+          <p class="testimonial-text">Budi is an exceptionally competent engineer. He doesn't just write code; he provides sophisticated architectural solutions.</p>
+          <p class="testimonial-author">John Doe</p>
+          <p class="testimonial-role">CTO at RetailCorp</p>
+        </div>
+
+        <div class="testimonial-card reveal" style="--d:3">
+          <div class="testimonial-mark">"</div>
+          <p class="testimonial-text">Working with Budi is a pleasure. His time estimates are always spot-on, and his code is remarkably clean.</p>
+          <p class="testimonial-author">Jane Smith</p>
+          <p class="testimonial-role">Product Manager</p>
+        </div>
+
+        <div class="testimonial-card reveal" style="--d:4">
+          <div class="testimonial-mark">"</div>
+          <p class="testimonial-text">His attention to UI detail is unmatched. Budi's code implementation is always perfectly pixel-aligned with my Figma designs.</p>
+          <p class="testimonial-author">Robert Brown</p>
+          <p class="testimonial-role">Lead Designer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="section-tag reveal" style="--d:0">007 — Contact</div>
+      <h2 class="section-heading reveal" style="--d:1">Let's <em>build</em></h2>
+
+      <div class="contact-inner">
+        <div class="contact-text reveal" style="--d:2">
+          Have a project in mind, need an engineer, or just want to talk code? Reach out through any channel below.
+        </div>
+        <div class="contact-links reveal" style="--d:3">
+          <a href="https://github.com/gusditya" target="_blank" rel="noopener noreferrer" class="contact-link" id="contactGithub">
+            <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.instagram.com/agus.aditya.127/" target="_blank" rel="noopener noreferrer" class="contact-link" id="contactInstagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Instagram
+          </a>
+          <a href="mailto:dwipadps123@gmail.com" class="contact-link" id="contactEmail">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            dwipadps123@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 AGUS ADITYA<span class="accent">.</span></p>
+      <p>BUILT WITH RAW HTML<span class="accent">,</span> CSS<span class="accent">,</span> JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
